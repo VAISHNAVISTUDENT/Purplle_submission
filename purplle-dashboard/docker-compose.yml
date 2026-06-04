@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  store-intelligence:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: store-intelligence:latest
+    container_name: store-intelligence-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      # Uncomment and set your Grok API key to enable AI insights
+      # GROK_API_KEY: "your-xai-grok-key-here"
+      STREAMLIT_SERVER_PORT: "8501"
+      STREAMLIT_SERVER_HEADLESS: "true"
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    volumes:
+      # Hot-reload data without rebuilding
+      - ./data:/app/data:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s

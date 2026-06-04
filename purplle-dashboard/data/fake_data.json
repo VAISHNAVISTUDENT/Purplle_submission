@@ -1,0 +1,425 @@
+{
+  "stores": {
+    "STORE_BLR_002": {
+      "name": "Apex Retail — Bangalore South",
+      "city": "Bangalore",
+      "open_hours": "10:00–22:00"
+    },
+    "STORE_MUM_001": {
+      "name": "Apex Retail — Mumbai Central",
+      "city": "Mumbai",
+      "open_hours": "10:00–22:00"
+    },
+    "STORE_DEL_003": {
+      "name": "Apex Retail — Delhi North",
+      "city": "Delhi",
+      "open_hours": "09:00–21:00"
+    },
+    "STORE_HYD_004": {
+      "name": "Apex Retail — Hyderabad Prime",
+      "city": "Hyderabad",
+      "open_hours": "10:00–22:00"
+    },
+    "STORE_CHN_005": {
+      "name": "Apex Retail — Chennai East",
+      "city": "Chennai",
+      "open_hours": "10:00–21:30"
+    }
+  },
+
+  "metrics": {
+    "STORE_BLR_002": {
+      "store_id": "STORE_BLR_002",
+      "window": "2026-06-01T00:00:00Z/2026-06-01T23:59:59Z",
+      "unique_visitors": 312,
+      "converted_visitors": 87,
+      "conversion_rate": 0.279,
+      "avg_dwell_per_zone": {
+        "SKINCARE": 142,
+        "HAIRCARE": 98,
+        "MAKEUP": 187,
+        "FRAGRANCES": 64,
+        "WELLNESS": 110,
+        "BILLING": 245
+      },
+      "current_queue_depth": 4,
+      "abandonment_rate": 0.18,
+      "revenue_inr": 187450.0,
+      "staff_count_active": 6,
+      "last_updated": "2026-06-01T18:42:11Z"
+    },
+    "STORE_MUM_001": {
+      "store_id": "STORE_MUM_001",
+      "window": "2026-06-01T00:00:00Z/2026-06-01T23:59:59Z",
+      "unique_visitors": 428,
+      "converted_visitors": 134,
+      "conversion_rate": 0.313,
+      "avg_dwell_per_zone": {
+        "SKINCARE": 165,
+        "HAIRCARE": 112,
+        "MAKEUP": 203,
+        "FRAGRANCES": 88,
+        "WELLNESS": 95,
+        "BILLING": 210
+      },
+      "current_queue_depth": 7,
+      "abandonment_rate": 0.22,
+      "revenue_inr": 264800.0,
+      "staff_count_active": 8,
+      "last_updated": "2026-06-01T18:42:11Z"
+    },
+    "STORE_DEL_003": {
+      "store_id": "STORE_DEL_003",
+      "window": "2026-06-01T00:00:00Z/2026-06-01T23:59:59Z",
+      "unique_visitors": 275,
+      "converted_visitors": 68,
+      "conversion_rate": 0.247,
+      "avg_dwell_per_zone": {
+        "SKINCARE": 133,
+        "HAIRCARE": 77,
+        "MAKEUP": 156,
+        "FRAGRANCES": 59,
+        "WELLNESS": 88,
+        "BILLING": 198
+      },
+      "current_queue_depth": 2,
+      "abandonment_rate": 0.15,
+      "revenue_inr": 142300.0,
+      "staff_count_active": 5,
+      "last_updated": "2026-06-01T18:42:11Z"
+    },
+    "STORE_HYD_004": {
+      "store_id": "STORE_HYD_004",
+      "window": "2026-06-01T00:00:00Z/2026-06-01T23:59:59Z",
+      "unique_visitors": 198,
+      "converted_visitors": 54,
+      "conversion_rate": 0.273,
+      "avg_dwell_per_zone": {
+        "SKINCARE": 122,
+        "HAIRCARE": 89,
+        "MAKEUP": 174,
+        "FRAGRANCES": 71,
+        "WELLNESS": 103,
+        "BILLING": 220
+      },
+      "current_queue_depth": 0,
+      "abandonment_rate": 0.12,
+      "revenue_inr": 98750.0,
+      "staff_count_active": 4,
+      "last_updated": "2026-06-01T18:42:11Z"
+    },
+    "STORE_CHN_005": {
+      "store_id": "STORE_CHN_005",
+      "window": "2026-06-01T00:00:00Z/2026-06-01T23:59:59Z",
+      "unique_visitors": 241,
+      "converted_visitors": 79,
+      "conversion_rate": 0.328,
+      "avg_dwell_per_zone": {
+        "SKINCARE": 155,
+        "HAIRCARE": 105,
+        "MAKEUP": 192,
+        "FRAGRANCES": 82,
+        "WELLNESS": 118,
+        "BILLING": 235
+      },
+      "current_queue_depth": 3,
+      "abandonment_rate": 0.14,
+      "revenue_inr": 156900.0,
+      "staff_count_active": 5,
+      "last_updated": "2026-06-01T18:42:11Z"
+    }
+  },
+
+  "funnel": {
+    "STORE_BLR_002": {
+      "store_id": "STORE_BLR_002",
+      "stages": [
+        { "stage": "ENTRY", "label": "Store Entry", "count": 312, "dropoff_pct": 0.0 },
+        { "stage": "ZONE_VISIT", "label": "Zone Engagement", "count": 268, "dropoff_pct": 14.1 },
+        { "stage": "BILLING_QUEUE", "label": "Billing Queue", "count": 107, "dropoff_pct": 60.1 },
+        { "stage": "PURCHASE", "label": "Purchase Completed", "count": 87, "dropoff_pct": 18.7 }
+      ],
+      "reentry_count": 12,
+      "avg_session_duration_min": 18.4
+    },
+    "STORE_MUM_001": {
+      "store_id": "STORE_MUM_001",
+      "stages": [
+        { "stage": "ENTRY", "label": "Store Entry", "count": 428, "dropoff_pct": 0.0 },
+        { "stage": "ZONE_VISIT", "label": "Zone Engagement", "count": 381, "dropoff_pct": 11.0 },
+        { "stage": "BILLING_QUEUE", "label": "Billing Queue", "count": 171, "dropoff_pct": 55.1 },
+        { "stage": "PURCHASE", "label": "Purchase Completed", "count": 134, "dropoff_pct": 21.6 }
+      ],
+      "reentry_count": 23,
+      "avg_session_duration_min": 21.2
+    },
+    "STORE_DEL_003": {
+      "store_id": "STORE_DEL_003",
+      "stages": [
+        { "stage": "ENTRY", "label": "Store Entry", "count": 275, "dropoff_pct": 0.0 },
+        { "stage": "ZONE_VISIT", "label": "Zone Engagement", "count": 220, "dropoff_pct": 20.0 },
+        { "stage": "BILLING_QUEUE", "label": "Billing Queue", "count": 88, "dropoff_pct": 60.0 },
+        { "stage": "PURCHASE", "label": "Purchase Completed", "count": 68, "dropoff_pct": 22.7 }
+      ],
+      "reentry_count": 8,
+      "avg_session_duration_min": 15.7
+    },
+    "STORE_HYD_004": {
+      "store_id": "STORE_HYD_004",
+      "stages": [
+        { "stage": "ENTRY", "label": "Store Entry", "count": 198, "dropoff_pct": 0.0 },
+        { "stage": "ZONE_VISIT", "label": "Zone Engagement", "count": 171, "dropoff_pct": 13.6 },
+        { "stage": "BILLING_QUEUE", "label": "Billing Queue", "count": 66, "dropoff_pct": 61.4 },
+        { "stage": "PURCHASE", "label": "Purchase Completed", "count": 54, "dropoff_pct": 18.2 }
+      ],
+      "reentry_count": 5,
+      "avg_session_duration_min": 16.9
+    },
+    "STORE_CHN_005": {
+      "store_id": "STORE_CHN_005",
+      "stages": [
+        { "stage": "ENTRY", "label": "Store Entry", "count": 241, "dropoff_pct": 0.0 },
+        { "stage": "ZONE_VISIT", "label": "Zone Engagement", "count": 210, "dropoff_pct": 12.9 },
+        { "stage": "BILLING_QUEUE", "label": "Billing Queue", "count": 97, "dropoff_pct": 53.8 },
+        { "stage": "PURCHASE", "label": "Purchase Completed", "count": 79, "dropoff_pct": 18.6 }
+      ],
+      "reentry_count": 10,
+      "avg_session_duration_min": 19.8
+    }
+  },
+
+  "heatmap": {
+    "STORE_BLR_002": {
+      "store_id": "STORE_BLR_002",
+      "zones": [
+        { "zone_id": "SKINCARE", "visit_frequency": 88, "avg_dwell_sec": 142, "normalized_score": 82, "data_confidence": "HIGH" },
+        { "zone_id": "MAKEUP", "visit_frequency": 95, "avg_dwell_sec": 187, "normalized_score": 100, "data_confidence": "HIGH" },
+        { "zone_id": "HAIRCARE", "visit_frequency": 71, "avg_dwell_sec": 98, "normalized_score": 58, "data_confidence": "HIGH" },
+        { "zone_id": "FRAGRANCES", "visit_frequency": 42, "avg_dwell_sec": 64, "normalized_score": 28, "data_confidence": "HIGH" },
+        { "zone_id": "WELLNESS", "visit_frequency": 61, "avg_dwell_sec": 110, "normalized_score": 47, "data_confidence": "HIGH" },
+        { "zone_id": "BILLING", "visit_frequency": 107, "avg_dwell_sec": 245, "normalized_score": 95, "data_confidence": "HIGH" }
+      ]
+    },
+    "STORE_MUM_001": {
+      "store_id": "STORE_MUM_001",
+      "zones": [
+        { "zone_id": "SKINCARE", "visit_frequency": 112, "avg_dwell_sec": 165, "normalized_score": 88, "data_confidence": "HIGH" },
+        { "zone_id": "MAKEUP", "visit_frequency": 128, "avg_dwell_sec": 203, "normalized_score": 100, "data_confidence": "HIGH" },
+        { "zone_id": "HAIRCARE", "visit_frequency": 89, "avg_dwell_sec": 112, "normalized_score": 61, "data_confidence": "HIGH" },
+        { "zone_id": "FRAGRANCES", "visit_frequency": 67, "avg_dwell_sec": 88, "normalized_score": 40, "data_confidence": "HIGH" },
+        { "zone_id": "WELLNESS", "visit_frequency": 74, "avg_dwell_sec": 95, "normalized_score": 46, "data_confidence": "HIGH" },
+        { "zone_id": "BILLING", "visit_frequency": 171, "avg_dwell_sec": 210, "normalized_score": 96, "data_confidence": "HIGH" }
+      ]
+    },
+    "STORE_DEL_003": {
+      "store_id": "STORE_DEL_003",
+      "zones": [
+        { "zone_id": "SKINCARE", "visit_frequency": 78, "avg_dwell_sec": 133, "normalized_score": 74, "data_confidence": "HIGH" },
+        { "zone_id": "MAKEUP", "visit_frequency": 82, "avg_dwell_sec": 156, "normalized_score": 85, "data_confidence": "HIGH" },
+        { "zone_id": "HAIRCARE", "visit_frequency": 55, "avg_dwell_sec": 77, "normalized_score": 42, "data_confidence": "HIGH" },
+        { "zone_id": "FRAGRANCES", "visit_frequency": 28, "avg_dwell_sec": 59, "normalized_score": 18, "data_confidence": "LOW" },
+        { "zone_id": "WELLNESS", "visit_frequency": 47, "avg_dwell_sec": 88, "normalized_score": 35, "data_confidence": "HIGH" },
+        { "zone_id": "BILLING", "visit_frequency": 88, "avg_dwell_sec": 198, "normalized_score": 91, "data_confidence": "HIGH" }
+      ]
+    },
+    "STORE_HYD_004": {
+      "store_id": "STORE_HYD_004",
+      "zones": [
+        { "zone_id": "SKINCARE", "visit_frequency": 62, "avg_dwell_sec": 122, "normalized_score": 66, "data_confidence": "HIGH" },
+        { "zone_id": "MAKEUP", "visit_frequency": 74, "avg_dwell_sec": 174, "normalized_score": 88, "data_confidence": "HIGH" },
+        { "zone_id": "HAIRCARE", "visit_frequency": 48, "avg_dwell_sec": 89, "normalized_score": 44, "data_confidence": "HIGH" },
+        { "zone_id": "FRAGRANCES", "visit_frequency": 31, "avg_dwell_sec": 71, "normalized_score": 22, "data_confidence": "LOW" },
+        { "zone_id": "WELLNESS", "visit_frequency": 55, "avg_dwell_sec": 103, "normalized_score": 51, "data_confidence": "HIGH" },
+        { "zone_id": "BILLING", "visit_frequency": 66, "avg_dwell_sec": 220, "normalized_score": 94, "data_confidence": "HIGH" }
+      ]
+    },
+    "STORE_CHN_005": {
+      "store_id": "STORE_CHN_005",
+      "zones": [
+        { "zone_id": "SKINCARE", "visit_frequency": 91, "avg_dwell_sec": 155, "normalized_score": 79, "data_confidence": "HIGH" },
+        { "zone_id": "MAKEUP", "visit_frequency": 99, "avg_dwell_sec": 192, "normalized_score": 100, "data_confidence": "HIGH" },
+        { "zone_id": "HAIRCARE", "visit_frequency": 72, "avg_dwell_sec": 105, "normalized_score": 58, "data_confidence": "HIGH" },
+        { "zone_id": "FRAGRANCES", "visit_frequency": 54, "avg_dwell_sec": 82, "normalized_score": 39, "data_confidence": "HIGH" },
+        { "zone_id": "WELLNESS", "visit_frequency": 68, "avg_dwell_sec": 118, "normalized_score": 52, "data_confidence": "HIGH" },
+        { "zone_id": "BILLING", "visit_frequency": 97, "avg_dwell_sec": 235, "normalized_score": 97, "data_confidence": "HIGH" }
+      ]
+    }
+  },
+
+  "anomalies": {
+    "STORE_BLR_002": [
+      {
+        "anomaly_id": "ANO_BLR_001",
+        "store_id": "STORE_BLR_002",
+        "type": "BILLING_QUEUE_SPIKE",
+        "severity": "WARN",
+        "detected_at": "2026-06-01T17:45:00Z",
+        "description": "Queue depth reached 6 — 3× above 7-day average of 2.1",
+        "suggested_action": "Deploy additional billing staff or open secondary counter",
+        "resolved": false
+      },
+      {
+        "anomaly_id": "ANO_BLR_002",
+        "store_id": "STORE_BLR_002",
+        "type": "DEAD_ZONE",
+        "severity": "INFO",
+        "detected_at": "2026-06-01T11:30:00Z",
+        "description": "FRAGRANCES zone had zero visits for 38 minutes",
+        "suggested_action": "Check zone signage visibility or consider promotional placement",
+        "resolved": true
+      }
+    ],
+    "STORE_MUM_001": [
+      {
+        "anomaly_id": "ANO_MUM_001",
+        "store_id": "STORE_MUM_001",
+        "type": "BILLING_QUEUE_SPIKE",
+        "severity": "CRITICAL",
+        "detected_at": "2026-06-01T18:10:00Z",
+        "description": "Queue depth at 7 — sustained for 22 minutes. Abandonment rate 28% above baseline",
+        "suggested_action": "IMMEDIATE: Open express billing counter. Longest wait estimated 14 min",
+        "resolved": false
+      },
+      {
+        "anomaly_id": "ANO_MUM_002",
+        "store_id": "STORE_MUM_001",
+        "type": "CONVERSION_DROP",
+        "severity": "WARN",
+        "detected_at": "2026-06-01T14:00:00Z",
+        "description": "Conversion rate 28.1% vs 7-day avg of 34.2%",
+        "suggested_action": "Review checkout friction and billing zone layout for current shift",
+        "resolved": false
+      }
+    ],
+    "STORE_DEL_003": [
+      {
+        "anomaly_id": "ANO_DEL_001",
+        "store_id": "STORE_DEL_003",
+        "type": "DEAD_ZONE",
+        "severity": "WARN",
+        "detected_at": "2026-06-01T10:15:00Z",
+        "description": "FRAGRANCES and WELLNESS zones combined less than 8% of total traffic",
+        "suggested_action": "Evaluate end-cap promotions or cross-zone signage strategy",
+        "resolved": false
+      }
+    ],
+    "STORE_HYD_004": [],
+    "STORE_CHN_005": [
+      {
+        "anomaly_id": "ANO_CHN_001",
+        "store_id": "STORE_CHN_005",
+        "type": "CONVERSION_DROP",
+        "severity": "INFO",
+        "detected_at": "2026-06-01T16:30:00Z",
+        "description": "Conversion rate 29.5% vs 7-day avg of 33.8% — slight underperformance",
+        "suggested_action": "Monitor for next 2 hours; escalate if rate continues declining",
+        "resolved": false
+      }
+    ]
+  },
+
+  "health": {
+    "STORE_BLR_002": {
+      "store_id": "STORE_BLR_002",
+      "status": "HEALTHY",
+      "last_event_timestamp": "2026-06-01T18:41:58Z",
+      "feed_lag_seconds": 13,
+      "cameras_online": 3,
+      "cameras_total": 3,
+      "stale_feed": false,
+      "events_last_hour": 847
+    },
+    "STORE_MUM_001": {
+      "store_id": "STORE_MUM_001",
+      "status": "HEALTHY",
+      "last_event_timestamp": "2026-06-01T18:41:55Z",
+      "feed_lag_seconds": 16,
+      "cameras_online": 3,
+      "cameras_total": 3,
+      "stale_feed": false,
+      "events_last_hour": 1142
+    },
+    "STORE_DEL_003": {
+      "store_id": "STORE_DEL_003",
+      "status": "DEGRADED",
+      "last_event_timestamp": "2026-06-01T18:28:12Z",
+      "feed_lag_seconds": 830,
+      "cameras_online": 2,
+      "cameras_total": 3,
+      "stale_feed": true,
+      "events_last_hour": 312,
+      "stale_camera": "CAM_FLOOR_01"
+    },
+    "STORE_HYD_004": {
+      "store_id": "STORE_HYD_004",
+      "status": "HEALTHY",
+      "last_event_timestamp": "2026-06-01T18:41:50Z",
+      "feed_lag_seconds": 21,
+      "cameras_online": 3,
+      "cameras_total": 3,
+      "stale_feed": false,
+      "events_last_hour": 523
+    },
+    "STORE_CHN_005": {
+      "store_id": "STORE_CHN_005",
+      "status": "HEALTHY",
+      "last_event_timestamp": "2026-06-01T18:41:52Z",
+      "feed_lag_seconds": 19,
+      "cameras_online": 3,
+      "cameras_total": 3,
+      "stale_feed": false,
+      "events_last_hour": 641
+    }
+  },
+
+  "hourly_traffic": {
+    "STORE_BLR_002": [
+      {"hour": "10:00", "visitors": 18}, {"hour": "11:00", "visitors": 27},
+      {"hour": "12:00", "visitors": 35}, {"hour": "13:00", "visitors": 42},
+      {"hour": "14:00", "visitors": 38}, {"hour": "15:00", "visitors": 31},
+      {"hour": "16:00", "visitors": 44}, {"hour": "17:00", "visitors": 51},
+      {"hour": "18:00", "visitors": 26}
+    ],
+    "STORE_MUM_001": [
+      {"hour": "10:00", "visitors": 24}, {"hour": "11:00", "visitors": 38},
+      {"hour": "12:00", "visitors": 52}, {"hour": "13:00", "visitors": 61},
+      {"hour": "14:00", "visitors": 49}, {"hour": "15:00", "visitors": 43},
+      {"hour": "16:00", "visitors": 58}, {"hour": "17:00", "visitors": 72},
+      {"hour": "18:00", "visitors": 31}
+    ],
+    "STORE_DEL_003": [
+      {"hour": "09:00", "visitors": 12}, {"hour": "10:00", "visitors": 22},
+      {"hour": "11:00", "visitors": 31}, {"hour": "12:00", "visitors": 38},
+      {"hour": "13:00", "visitors": 29}, {"hour": "14:00", "visitors": 25},
+      {"hour": "15:00", "visitors": 33}, {"hour": "16:00", "visitors": 41},
+      {"hour": "17:00", "visitors": 44}
+    ],
+    "STORE_HYD_004": [
+      {"hour": "10:00", "visitors": 14}, {"hour": "11:00", "visitors": 21},
+      {"hour": "12:00", "visitors": 28}, {"hour": "13:00", "visitors": 33},
+      {"hour": "14:00", "visitors": 26}, {"hour": "15:00", "visitors": 22},
+      {"hour": "16:00", "visitors": 29}, {"hour": "17:00", "visitors": 25}
+    ],
+    "STORE_CHN_005": [
+      {"hour": "10:00", "visitors": 16}, {"hour": "11:00", "visitors": 26},
+      {"hour": "12:00", "visitors": 34}, {"hour": "13:00", "visitors": 41},
+      {"hour": "14:00", "visitors": 36}, {"hour": "15:00", "visitors": 29},
+      {"hour": "16:00", "visitors": 38}, {"hour": "17:00", "visitors": 21}
+    ]
+  },
+
+  "seven_day_conversion": {
+    "STORE_BLR_002": [
+      {"date": "2026-05-26", "rate": 0.291}, {"date": "2026-05-27", "rate": 0.312},
+      {"date": "2026-05-28", "rate": 0.285}, {"date": "2026-05-29", "rate": 0.267},
+      {"date": "2026-05-30", "rate": 0.298}, {"date": "2026-05-31", "rate": 0.305},
+      {"date": "2026-06-01", "rate": 0.279}
+    ],
+    "STORE_MUM_001": [
+      {"date": "2026-05-26", "rate": 0.334}, {"date": "2026-05-27", "rate": 0.341},
+      {"date": "2026-05-28", "rate": 0.328}, {"date": "2026-05-29", "rate": 0.319},
+      {"date": "2026-05-30", "rate": 0.342}, {"date": "2026-05-31", "rate": 0.338},
+      {"date": "2026-06-01", "rate": 0.313}
+    ]
+  }
+}

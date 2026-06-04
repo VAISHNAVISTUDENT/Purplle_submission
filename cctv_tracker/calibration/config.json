@@ -1,0 +1,70 @@
+{
+  "video": "footage/floor_camera_side1.mp4",
+  "frame_used": 0,
+  "gate_line": {
+    "pt1": [
+      625,
+      319
+    ],
+    "pt2": [
+      60,
+      615
+    ]
+  },
+  "zones": [
+    {
+      "name": "mars",
+      "box": [
+        465,
+        349,
+        720,
+        688
+      ]
+    },
+    {
+      "name": "loreal",
+      "box": [
+        467,
+        336,
+        714,
+        637
+      ]
+    },
+    {
+      "name": "swiss_beauty",
+      "box": [
+        770,
+        361,
+        1009,
+        841
+      ]
+    },
+    {
+      "name": "lakme",
+      "box": [
+        891,
+        372,
+        1238,
+        1020
+      ]
+    },
+    {
+      "name": "facecanada",
+      "box": [
+        1254,
+        401,
+        1480,
+        1139
+      ]
+    },
+    {
+      "name": "maybelline",
+      "box": [
+        1488,
+        406,
+        1878,
+        1140
+      ]
+    }
+  ]
+}
